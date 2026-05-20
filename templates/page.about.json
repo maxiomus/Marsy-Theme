@@ -1,0 +1,376 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "subheading": "",
+        "show_title": true,
+        "heading_font_size": "heading-large",
+        "show_content": true,
+        "text_font_size": "body-medium",
+        "align_text": "text-left",
+        "width": "wrapper",
+        "color_scheme": "",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "heading_tag": "automatic"
+      }
+    },
+    "section-double": {
+      "type": "section-double",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "title": "About Us",
+            "heading_font_size": "heading-x-large",
+            "padding_bottom": 16,
+            "heading_tag": "automatic"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Marsy is a celebration of <strong>color, culture, and confidence</strong>.</p><p>Rooted in Latino influence and reimagined for the modern woman, Marsy blends bold prints, sun-saturated hues, and feminine silhouettes with an urban, elevated edge. We design for the woman who carries warmth wherever she goes. The woman who turns sidewalks into runways. The woman who honors tradition while writing her own story.</p><p>Our collections are inspired by the rhythm of Latin cities, the texture of heritage craftsmanship, and the vibrancy of island palettes. From statement dresses in vivid orange and electric blue to intricate embroidery, sculpted bodices, and fluid halter silhouettes, every piece is created to feel alive.</p><p>Marsy is where culture meets contemporary. Where big prints meet refined tailoring. Where romance meets strength.</p><p>We design for moments that matter. Rooftop evenings. Destination celebrations. Summer in the city. Late-night dinners that turn into memories. Our pieces are meant to be seen, felt, and remembered.</p>",
+            "text_font_size": "body-medium",
+            "padding_bottom": 16
+          }
+        },
+        "text_8xfzmY": {
+          "type": "text",
+          "settings": {
+            "text": "<p>This is not minimalism. This is movement.<br/>This is color with intention.<br/>This is Marsy.</p>",
+            "text_font_size": "body-medium",
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text",
+        "text_8xfzmY"
+      ],
+      "settings": {
+        "image_1": "shopify://shop_images/anton-van-der-weijst-tH_Byj_IWbo-unsplash.jpg",
+        "image_width": "one-half",
+        "text_alignment": "text-left",
+        "layout": "is-reversed",
+        "width": "wrapper--full",
+        "height": "image-height",
+        "mobile_height": "four-fifty-height-hero--mobile",
+        "reverse_blocks": false,
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 50,
+        "show_placeholder": true
+      }
+    },
+    "section-columns": {
+      "type": "section-columns",
+      "blocks": {
+        "image": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/robert-katzki-jbtfM0XBeRc-unsplash_ffdda483-6a8d-470a-a847-8beae05f0569.jpg",
+            "image_width": 100,
+            "image_shape": "normal",
+            "title": "Color",
+            "heading_font_size": "heading-x-small",
+            "text": "<p>Bold hues inspired by sun-drenched coastlines, tropical florals, and the electric energy of Latin cities. We design in vivid palettes that are meant to be seen, felt, and remembered.</p>",
+            "text_font_size": "body-small",
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary hero__btn",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "image_aspect_ratio": 1.2,
+            "mobile_image_aspect_ratio": 1,
+            "heading_tag": "automatic"
+          }
+        },
+        "image-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/eric-prouzet-uwrCctb5Xzg-unsplash.jpg",
+            "image_width": 100,
+            "image_shape": "normal",
+            "title": "Culture",
+            "heading_font_size": "heading-x-small",
+            "text": "<p>Rooted in Latino heritage and reimagined for the modern woman. From intricate embroidery to sculpted silhouettes, our pieces honor tradition while embracing contemporary design.</p>",
+            "text_font_size": "body-small",
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary hero__btn",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "image_aspect_ratio": 1.2,
+            "mobile_image_aspect_ratio": 1,
+            "heading_tag": "automatic"
+          }
+        },
+        "image-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/imana-V8So-04AcCA-unsplash.jpg",
+            "image_width": 100,
+            "image_shape": "normal",
+            "title": "Confidence",
+            "heading_font_size": "heading-x-small",
+            "text": "<p>Made for women who take up space with grace and power. Marsy is designed to move with you, turn heads effortlessly, and celebrate your presence wherever you go.</p>",
+            "text_font_size": "body-small",
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary hero__btn",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "image_aspect_ratio": 1.2,
+            "mobile_image_aspect_ratio": 1,
+            "heading_tag": "automatic"
+          }
+        }
+      },
+      "block_order": [
+        "image",
+        "image-0",
+        "image-1"
+      ],
+      "settings": {
+        "title": "",
+        "heading_font_size": "heading-medium",
+        "align_heading": "text-left",
+        "align_text": "text-center",
+        "width": "wrapper--full-padded",
+        "align_columns": "flex-align-top",
+        "layout": "grid",
+        "grid": 3,
+        "layout_mobile": "slider",
+        "color_scheme": "",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "heading_tag": "automatic"
+      }
+    },
+    "section-double-0": {
+      "type": "section-double",
+      "blocks": {
+        "heading-0": {
+          "type": "heading",
+          "settings": {
+            "title": "Born from rhythm and sunlight",
+            "heading_font_size": "heading-small",
+            "padding_bottom": 16,
+            "heading_tag": "automatic"
+          }
+        },
+        "text-0": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Marsy was created to celebrate the bold spirit of Latino heritage through modern design. Inspired by the vibrancy of tropical landscapes, city streets, and generational craftsmanship, we design statement pieces that blend saturated color, sculpted silhouettes, and effortless femininity.</p><p>Each collection is a balance of tradition and forward-thinking style. Designed to stand out. Designed to move. Designed to empower.</p>",
+            "text_font_size": "body-medium",
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "heading-0",
+        "text-0"
+      ],
+      "settings": {
+        "image_1": "shopify://shop_images/imana-AkcThzohid4-unsplash.jpg",
+        "image_width": "one-half",
+        "text_alignment": "text-left",
+        "layout": "",
+        "width": "wrapper--full",
+        "height": "sixty-fifty-height-hero",
+        "mobile_height": "four-fifty-height-hero--mobile",
+        "reverse_blocks": false,
+        "color_scheme": "",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "show_placeholder": true
+      }
+    },
+    "section-announcement": {
+      "type": "section-announcement",
+      "blocks": {
+        "text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Make an announcement</strong> | More info</p>",
+            "text_font_size": "body-small",
+            "color": "",
+            "target_device_enabled": false,
+            "target_device": "mobile"
+          }
+        }
+      },
+      "block_order": [
+        "text-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "slider_speed": 7,
+        "text_alignment": "center",
+        "marquee_speed": 100,
+        "direction": "ticker-rtl",
+        "message_spacing": 10,
+        "show_border": false,
+        "layout": "marquee",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section-collections-list": {
+      "type": "section-collections-list",
+      "blocks": {
+        "collection": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "title": ""
+          }
+        },
+        "collection-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "title": ""
+          }
+        },
+        "collection-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "title": ""
+          }
+        },
+        "collection-2": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "title": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection",
+        "collection-0",
+        "collection-1",
+        "collection-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "heading_font_size": "heading-medium",
+        "description": "",
+        "text_font_size": "body-medium",
+        "button_text": "",
+        "button_url": "shopify://collections",
+        "button_type": "btn--primary",
+        "button_size": "",
+        "button_style": "btn--solid",
+        "show_arrow": false,
+        "aspect_ratio": 1.2,
+        "width": "wrapper--full-padded",
+        "layout": "grid",
+        "grid": 4,
+        "layout_mobile": "slider",
+        "color_scheme": "",
+        "padding_top": 50,
+        "padding_bottom": 32,
+        "heading_tag": "automatic"
+      }
+    },
+    "section-press-logos": {
+      "type": "section-press-logos",
+      "blocks": {
+        "logo-item-header": {
+          "type": "logo-item-header",
+          "settings": {
+            "logo_width": 150,
+            "link": "",
+            "text": "Include a brief quote from a brand that loves your products",
+            "heading_font_size": "heading-small"
+          }
+        },
+        "logo-item-header-0": {
+          "type": "logo-item-header",
+          "settings": {
+            "logo_width": 150,
+            "link": "",
+            "text": "Include a brief quote from a brand that loves your products",
+            "heading_font_size": "heading-small"
+          }
+        },
+        "logo-item-header-1": {
+          "type": "logo-item-header",
+          "settings": {
+            "logo_width": 150,
+            "link": "",
+            "text": "Include a brief quote from a brand that loves your products",
+            "heading_font_size": "heading-small"
+          }
+        },
+        "logo-item-header-2": {
+          "type": "logo-item-header",
+          "settings": {
+            "logo_width": 150,
+            "link": "",
+            "text": "Include a brief quote from a brand that loves your products",
+            "heading_font_size": "heading-small"
+          }
+        }
+      },
+      "block_order": [
+        "logo-item-header",
+        "logo-item-header-0",
+        "logo-item-header-1",
+        "logo-item-header-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "enable_heading_slider": false,
+        "logo_opacity": 60,
+        "title": "As seen in",
+        "color_scheme": "",
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    },
+    "section-divider": {
+      "type": "section-divider",
+      "disabled": true,
+      "settings": {
+        "show_line": true,
+        "width": "wrapper--full-padded",
+        "color_scheme": "",
+        "padding_top": 31,
+        "padding_bottom": 50
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "section-double",
+    "section-columns",
+    "section-double-0",
+    "section-announcement",
+    "section-collections-list",
+    "section-press-logos",
+    "section-divider"
+  ]
+}

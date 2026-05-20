@@ -1,0 +1,494 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "section-video": {
+      "type": "section-video",
+      "name": "Video",
+      "settings": {
+        "video": "shopify://files/videos/mixkit-fashion-model-in-front-of-multiple-mirrors-809-hd-ready.mp4",
+        "show_video_popup": false,
+        "video_popup_social": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "title": "New Light",
+        "heading_font_size": "heading-medium",
+        "text": "<p>Clean lines, fresh palettes, and quiet confidence.</p>",
+        "text_font_size": "body-medium",
+        "flex_align": "align--middle-left",
+        "link_text": "Shop Now",
+        "link": "",
+        "button_type": "btn--white",
+        "button_size": "",
+        "button_style": "btn--text",
+        "show_arrow": false,
+        "desktop_height": "screen-height-three-quarters",
+        "mobile_height": "screen-height-one-third--mobile",
+        "width": "wrapper--full-padded",
+        "color_scheme": "scheme-1",
+        "show_text_background": false,
+        "color": "#ffffff",
+        "overlay_type": "disabled",
+        "padding_top": 32,
+        "padding_bottom": 32,
+        "heading_tag": "automatic"
+      }
+    },
+    "section_multicolumn_FWdzVe": {
+      "type": "section-multicolumn",
+      "blocks": {
+        "image_overlay_JHgbkp": {
+          "type": "image-overlay",
+          "settings": {
+            "column_width": 50,
+            "image": "shopify://shop_images/jay-soundo-eEGrRm47h6U-unsplash.jpg",
+            "image_width": 100,
+            "image_aspect_ratio": 1.4,
+            "mobile_image_aspect_ratio": 1.3,
+            "image_shape": "normal",
+            "title": "Campaign",
+            "heading_font_size": "heading-x-small",
+            "text": "",
+            "text_font_size": "body-medium",
+            "alignment": "align--top-left-desktop",
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_style": "btn--solid",
+            "show_arrow": true,
+            "color": "#ffffff",
+            "overlay_type": "disabled",
+            "heading_tag": "automatic"
+          }
+        },
+        "image_overlay_ABGdda": {
+          "type": "image-overlay",
+          "settings": {
+            "column_width": 50,
+            "image": "shopify://shop_images/jay-soundo-Cd0KOxkWJe4-unsplash.jpg",
+            "image_width": 100,
+            "image_aspect_ratio": 1.4,
+            "mobile_image_aspect_ratio": 1.3,
+            "image_shape": "normal",
+            "title": "Campaign",
+            "heading_font_size": "heading-x-small",
+            "text": "",
+            "text_font_size": "body-medium",
+            "alignment": "align--top-right-desktop",
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_style": "btn--solid",
+            "show_arrow": true,
+            "color": "#ffffff",
+            "overlay_type": "disabled",
+            "heading_tag": "automatic"
+          }
+        }
+      },
+      "block_order": [
+        "image_overlay_JHgbkp",
+        "image_overlay_ABGdda"
+      ],
+      "name": "Multi column",
+      "settings": {
+        "title": "",
+        "heading_font_size": "heading-medium",
+        "description": "",
+        "align_heading": "text-left",
+        "align_text": "text-left",
+        "width": "wrapper",
+        "align_columns": "flex-align-top",
+        "layout_mobile": "2",
+        "color_scheme": "",
+        "padding_top": 32,
+        "padding_bottom": 32,
+        "heading_tag": "automatic"
+      }
+    },
+    "section_video_7LrThh": {
+      "type": "section-video",
+      "name": "Video",
+      "settings": {
+        "video": "shopify://files/videos/6969584-hd_1920_1080_25fps.mp4",
+        "show_video_popup": false,
+        "video_popup_social": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "title": "Black Tie",
+        "heading_font_size": "heading-medium",
+        "text": "<p>Oh, so classic.</p>",
+        "text_font_size": "body-small",
+        "flex_align": "align--middle-right",
+        "link_text": "Shop Now",
+        "link": "",
+        "button_type": "btn--white",
+        "button_size": "btn--small",
+        "button_style": "btn--text",
+        "show_arrow": false,
+        "desktop_height": "screen-height-two-thirds",
+        "mobile_height": "image-height--mobile",
+        "width": "wrapper--full-padded",
+        "color_scheme": "scheme-1",
+        "show_text_background": false,
+        "color": "#ffffff",
+        "overlay_type": "disabled",
+        "padding_top": 32,
+        "padding_bottom": 32,
+        "heading_tag": "automatic"
+      }
+    },
+    "section_multicolumn_gHddyg": {
+      "type": "section-multicolumn",
+      "blocks": {
+        "image_overlay_qU8Wmf": {
+          "type": "image-overlay",
+          "settings": {
+            "column_width": 50,
+            "image": "shopify://shop_images/jay-soundo-vAtzSrqxkvU-unsplash.jpg",
+            "image_width": 100,
+            "image_aspect_ratio": 1.4,
+            "mobile_image_aspect_ratio": 1.3,
+            "image_shape": "normal",
+            "title": "Campaign",
+            "heading_font_size": "heading-x-small",
+            "text": "",
+            "text_font_size": "body-medium",
+            "alignment": "align--top-left-desktop",
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_style": "btn--solid",
+            "show_arrow": true,
+            "color": "#ffffff",
+            "overlay_type": "disabled",
+            "heading_tag": "automatic"
+          }
+        },
+        "image_overlay_zRgAmU": {
+          "type": "image-overlay",
+          "settings": {
+            "column_width": 50,
+            "image": "shopify://shop_images/thiago-goncalves-oGfdczFFuyo-unsplash.jpg",
+            "image_width": 100,
+            "image_aspect_ratio": 1.4,
+            "mobile_image_aspect_ratio": 1.3,
+            "image_shape": "normal",
+            "title": "Campaign",
+            "heading_font_size": "heading-x-small",
+            "text": "",
+            "text_font_size": "body-medium",
+            "alignment": "align--top-right-desktop",
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_style": "btn--solid",
+            "show_arrow": true,
+            "color": "#ffffff",
+            "overlay_type": "disabled",
+            "heading_tag": "automatic"
+          }
+        }
+      },
+      "block_order": [
+        "image_overlay_qU8Wmf",
+        "image_overlay_zRgAmU"
+      ],
+      "name": "Multi column",
+      "settings": {
+        "title": "",
+        "heading_font_size": "heading-medium",
+        "description": "",
+        "align_heading": "text-left",
+        "align_text": "text-left",
+        "width": "wrapper",
+        "align_columns": "flex-align-top",
+        "layout_mobile": "2",
+        "color_scheme": "",
+        "padding_top": 32,
+        "padding_bottom": 32,
+        "heading_tag": "automatic"
+      }
+    },
+    "section_video_gqh4BL": {
+      "type": "section-video",
+      "disabled": true,
+      "name": "Video",
+      "settings": {
+        "show_video_popup": false,
+        "video_popup_social": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "title": "Video Campaign",
+        "heading_font_size": "heading-medium",
+        "text": "",
+        "text_font_size": "body-small",
+        "flex_align": "align--middle-left",
+        "link_text": "",
+        "link": "",
+        "button_type": "btn--white",
+        "button_size": "btn--small",
+        "button_style": "btn--text",
+        "show_arrow": false,
+        "desktop_height": "screen-height-two-thirds",
+        "mobile_height": "image-height--mobile",
+        "width": "wrapper--full-padded",
+        "color_scheme": "scheme-1",
+        "show_text_background": false,
+        "color": "#ffffff",
+        "overlay_type": "disabled",
+        "padding_top": 32,
+        "padding_bottom": 32,
+        "heading_tag": "automatic"
+      }
+    },
+    "section_custom_content_NXBtjb": {
+      "type": "section-custom-content",
+      "blocks": {
+        "image_4cNEcy": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/chris-barbalis-w6ulcdw6QqE-unsplash.jpg",
+            "title": "Campaign",
+            "heading_font_size": "heading-small",
+            "text": "",
+            "text_font_size": "body-small",
+            "flex_align": "align--bottom-left",
+            "show_text_background": false,
+            "bg_color": "",
+            "color": "#ffffff",
+            "overlay_type": "disabled",
+            "link_text": "",
+            "link": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "heading_tag": "automatic"
+          }
+        },
+        "video_r8P7Ty": {
+          "type": "video",
+          "settings": {
+            "show_video_popup": false,
+            "video_popup_social": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "title": "Video Campaign",
+            "heading_font_size": "heading-small",
+            "text": "<p>Tell your brand's story through images.</p>",
+            "text_font_size": "body-small",
+            "flex_align": "align--middle-center",
+            "link_text": "",
+            "link": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--text",
+            "show_arrow": false,
+            "show_text_background": false,
+            "bg_color": "",
+            "color": "#ffffff",
+            "overlay_type": "disabled",
+            "heading_tag": "automatic"
+          }
+        }
+      },
+      "block_order": [
+        "image_4cNEcy",
+        "video_r8P7Ty"
+      ],
+      "disabled": true,
+      "name": "Custom section",
+      "settings": {
+        "borders": false,
+        "gutters": true,
+        "width": "wrapper",
+        "height": "screen-height-two-thirds",
+        "mobile_height": "image-height--mobile",
+        "reverse_blocks": false,
+        "color_scheme": "",
+        "padding_top": 32,
+        "padding_bottom": 32
+      }
+    },
+    "section_multicolumn_QzBKDQ": {
+      "type": "section-multicolumn",
+      "blocks": {
+        "image_overlay_hNH9QF": {
+          "type": "image-overlay",
+          "settings": {
+            "column_width": 20,
+            "image_width": 100,
+            "image_aspect_ratio": 1.4,
+            "mobile_image_aspect_ratio": 1.2,
+            "image_shape": "normal",
+            "title": "Campaign",
+            "heading_font_size": "heading-small",
+            "text": "",
+            "text_font_size": "body-medium",
+            "alignment": "align--top-left-desktop",
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "color": "#212121",
+            "overlay_type": "disabled",
+            "heading_tag": "automatic"
+          }
+        },
+        "image_overlay_6NTHt9": {
+          "type": "image-overlay",
+          "settings": {
+            "column_width": 20,
+            "image_width": 100,
+            "image_aspect_ratio": 1.4,
+            "mobile_image_aspect_ratio": 1.2,
+            "image_shape": "normal",
+            "title": "Campaign",
+            "heading_font_size": "heading-small",
+            "text": "",
+            "text_font_size": "body-medium",
+            "alignment": "align--top-left-desktop",
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "color": "#212121",
+            "overlay_type": "disabled",
+            "heading_tag": "automatic"
+          }
+        },
+        "image_overlay_gtmwN4": {
+          "type": "image-overlay",
+          "settings": {
+            "column_width": 20,
+            "image_width": 100,
+            "image_aspect_ratio": 1.4,
+            "mobile_image_aspect_ratio": 1.2,
+            "image_shape": "normal",
+            "title": "Campaign",
+            "heading_font_size": "heading-small",
+            "text": "",
+            "text_font_size": "body-medium",
+            "alignment": "align--top-left-desktop",
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "color": "#212121",
+            "overlay_type": "disabled",
+            "heading_tag": "automatic"
+          }
+        },
+        "image_overlay_MJzYEC": {
+          "type": "image-overlay",
+          "settings": {
+            "column_width": 20,
+            "image_width": 100,
+            "image_aspect_ratio": 1.4,
+            "mobile_image_aspect_ratio": 1.2,
+            "image_shape": "normal",
+            "title": "Campaign",
+            "heading_font_size": "heading-small",
+            "text": "",
+            "text_font_size": "body-medium",
+            "alignment": "align--top-left-desktop",
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "color": "#212121",
+            "overlay_type": "disabled",
+            "heading_tag": "automatic"
+          }
+        },
+        "image_overlay_JHqQX6": {
+          "type": "image-overlay",
+          "settings": {
+            "column_width": 20,
+            "image_width": 100,
+            "image_aspect_ratio": 1.4,
+            "mobile_image_aspect_ratio": 1.2,
+            "image_shape": "normal",
+            "title": "Campaign",
+            "heading_font_size": "heading-small",
+            "text": "",
+            "text_font_size": "body-medium",
+            "alignment": "align--top-left-desktop",
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "color": "#212121",
+            "overlay_type": "disabled",
+            "heading_tag": "automatic"
+          }
+        }
+      },
+      "block_order": [
+        "image_overlay_hNH9QF",
+        "image_overlay_6NTHt9",
+        "image_overlay_gtmwN4",
+        "image_overlay_MJzYEC",
+        "image_overlay_JHqQX6"
+      ],
+      "disabled": true,
+      "name": "Multi column",
+      "settings": {
+        "title": "",
+        "heading_font_size": "heading-medium",
+        "description": "",
+        "align_heading": "text-left",
+        "align_text": "text-left",
+        "width": "wrapper--full-padded",
+        "align_columns": "flex-align-top",
+        "layout_mobile": "slider",
+        "color_scheme": "",
+        "padding_top": 32,
+        "padding_bottom": 32,
+        "heading_tag": "automatic"
+      }
+    },
+    "section_collection_mbLg4N": {
+      "type": "section-collection",
+      "name": "Featured collection",
+      "settings": {
+        "featured_collection": "clothing",
+        "heading": "Best Sellers",
+        "heading_font_size": "heading-x-small",
+        "description": "",
+        "text_font_size": "body-medium",
+        "layout": "inline",
+        "link_text": "",
+        "link_url": "",
+        "button_type": "btn--primary",
+        "button_size": "",
+        "button_style": "btn--solid",
+        "show_arrow": false,
+        "layout_desktop": "slider",
+        "grid": 4,
+        "rows": 3,
+        "width": "wrapper",
+        "layout_mobile": "slider",
+        "color_scheme": "",
+        "padding_top": 32,
+        "padding_bottom": 32,
+        "heading_tag": "automatic"
+      }
+    }
+  },
+  "order": [
+    "section-video",
+    "section_multicolumn_FWdzVe",
+    "section_video_7LrThh",
+    "section_multicolumn_gHddyg",
+    "section_video_gqh4BL",
+    "section_custom_content_NXBtjb",
+    "section_multicolumn_QzBKDQ",
+    "section_collection_mbLg4N"
+  ]
+}

@@ -1,0 +1,264 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "section-divider": {
+      "type": "section-divider",
+      "settings": {
+        "show_line": true,
+        "width": "wrapper--full",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "main-page": {
+      "type": "main-page",
+      "settings": {
+        "subheading": "",
+        "show_title": true,
+        "heading_font_size": "heading-large",
+        "show_content": true,
+        "text_font_size": "body-medium",
+        "align_text": "text-center",
+        "width": "wrapper",
+        "color_scheme": "",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "heading_tag": "automatic"
+      }
+    },
+    "section_custom_content_y3Yzw8": {
+      "type": "section-custom-content",
+      "blocks": {
+        "text_ijHwRh": {
+          "type": "text",
+          "settings": {
+            "subheading": "",
+            "title": "Business Hours",
+            "heading_font_size": "heading-x-small",
+            "text": "<p><strong>Monday - Friday:</strong> 8:00 AM - 5:00 PM (PST)</p><p><strong>Saturday - Sunday:</strong> Closed</p>",
+            "text_font_size": "body-small",
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "show_social_links": false,
+            "text_columns": 1,
+            "align_text": "text-center",
+            "bg_color": "",
+            "color": "",
+            "heading_tag": "automatic"
+          }
+        },
+        "text_RLCKJh": {
+          "type": "text",
+          "settings": {
+            "subheading": "",
+            "title": "Email",
+            "heading_font_size": "heading-x-small",
+            "text": "<p><strong>General Inquiry: </strong>info@iammarsy.com</p>",
+            "text_font_size": "body-small",
+            "button_text": "",
+            "button_url": "",
+            "button_type": "btn--primary",
+            "button_size": "",
+            "button_style": "btn--solid",
+            "show_arrow": false,
+            "show_social_links": false,
+            "text_columns": 1,
+            "align_text": "text-center",
+            "bg_color": "",
+            "color": "",
+            "heading_tag": "automatic"
+          }
+        }
+      },
+      "block_order": [
+        "text_ijHwRh",
+        "text_RLCKJh"
+      ],
+      "name": "Custom section",
+      "settings": {
+        "borders": true,
+        "gutters": false,
+        "width": "wrapper",
+        "height": "screen-height-one-half",
+        "mobile_height": "screen-height-one-half--mobile",
+        "reverse_blocks": false,
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "contact-form": {
+      "type": "contact-form",
+      "blocks": {
+        "formHeading": {
+          "type": "formHeading",
+          "disabled": true,
+          "settings": {
+            "title": "All products in this store are for demo purposes only. No orders can be placed on this store."
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "title": "Full Name",
+            "required": true
+          }
+        },
+        "email": {
+          "type": "email",
+          "settings": {
+            "title": "Email",
+            "required": true
+          }
+        },
+        "body": {
+          "type": "body",
+          "settings": {
+            "title": "Message",
+            "required": true
+          }
+        },
+        "formHeading-0": {
+          "type": "formHeading",
+          "settings": {
+            "title": "Optional"
+          }
+        },
+        "checkbox": {
+          "type": "checkbox",
+          "settings": {
+            "title": "This is urgent",
+            "required": false
+          }
+        },
+        "select": {
+          "type": "select",
+          "settings": {
+            "title": "Select an option",
+            "required": false,
+            "label-one": "- Pick an option -",
+            "label-two": "General Inquiry",
+            "label-three": "Order Status",
+            "label-four": "Returns",
+            "label-five": "Shipping",
+            "label-six": "Other"
+          }
+        }
+      },
+      "block_order": [
+        "formHeading",
+        "text",
+        "email",
+        "body",
+        "formHeading-0",
+        "checkbox",
+        "select"
+      ],
+      "settings": {
+        "title": "",
+        "heading_font_size": "heading-large",
+        "terms": true,
+        "width": "wrapper--narrow",
+        "color_scheme": "",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "heading_tag": "automatic"
+      }
+    },
+    "section-accordion-group": {
+      "type": "section-accordion-group",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "title": "FAQs"
+          }
+        },
+        "question": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "How can I track my order?",
+            "content": "<p>When your order has shipped, you will receive an email notification from us, which will include a tracking number you can use to check its status. Please allow 48 hours for the tracking information to become available. </p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": ""
+          }
+        },
+        "question_nyUWDF": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "What is your return policy?",
+            "content": "<p>If you are not satisfied with your purchase, return it to us for a full refund, subject to the following terms:</p><ul><li>Return must be requested within 14 days of the delivery date.</li><li>Items must be returned undamaged, unused, and with original tags attached.</li><li>Items must be returned with their packing slip. If a packing slip is not available, please include your order number on a note in your return package.</li></ul>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": ""
+          }
+        },
+        "question-0": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "When will my order ship?",
+            "content": "<ul><li>All orders with Ground (Economy) Shipping are processed and shipped within 1 to 3 business days.</li><li>Expedited orders placed before 11:00 AM PT or (2:00 PM ET) from Tuesday - Thursday will be shipped the same day.</li></ul><p>After receiving your order confirmation email. You will receive another notification email with the tracking information when your order has shipped. Weekends and holidays are excluded from the standard order processing and shipping times. Please account for non-business days when selecting your desired shipping method.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": ""
+          }
+        },
+        "question-1": {
+          "type": "question",
+          "settings": {
+            "default_open": false,
+            "title": "When will I be refunded?",
+            "content": "<p>Returns are processed within 3 to 5 business days after your item(s) are delivered to our facility. Once your return is processed, you will be advised if the refund is approved or not. If approved, you will be notified and a refund will be issued to your original payment method. Please allow up to 10 business days for your refund to reflect on your credit card account. This varies depending on your financial institution.</p>",
+            "show_icon": false,
+            "icon_name": "icon-award",
+            "icon_size": 20,
+            "icon_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "question",
+        "question_nyUWDF",
+        "question-0",
+        "question-1"
+      ],
+      "settings": {
+        "heading_font_size": "heading-medium",
+        "question_font_size": "heading-mini",
+        "width": "wrapper",
+        "columns": "2",
+        "color_scheme": "",
+        "padding_top": 50,
+        "padding_bottom": 50
+      }
+    }
+  },
+  "order": [
+    "section-divider",
+    "main-page",
+    "section_custom_content_y3Yzw8",
+    "contact-form",
+    "section-accordion-group"
+  ]
+}

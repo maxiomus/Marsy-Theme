@@ -1,0 +1,25 @@
+{% comment %} <!-- /snippets/custom-css.liquid --> {% endcomment %}
+<style>
+{% comment %} Product grid layout: decrease grid item size when grid layout is slider {% endcomment %}
+@media only screen and (max-width: 749px) {
+  .grid--mobile-slider .grid-item { width: calc(55% - 50px) !important; }
+}
+@media only screen and (min-width: 1200px) {
+  .grid--slider { --item-width: calc((100vw - var(--scrollbar-width) - var(--outer) * 2) * 0.17) !important; }
+}
+
+{%- unless settings.product_grid_center -%}
+{% comment %} Product grid: realign product info {% endcomment %}
+.product-item__info { padding-left: 6px; }
+{%- endunless -%}
+
+{%- if request.page_type == 'product' -%}
+{%- comment -%} Product page: resize variant pickers {%- endcomment -%}
+.radio__fieldset .radio__button label { padding: 4px; min-width: 26px; line-height: normal; }   
+{%- comment -%} Product page: inject bold spec labels (Style#, Size, Measurements) {%- endcomment -%}
+.product-desc.style::before { content:"Style# "; font-weight: bold; }
+.product-desc.user6::before { content:"Measurements from size S: "; font-weight: bold; }
+.p2::before { content:"Size on Model: "; font-weight: bold; }
+.p3::before { content:"Model Measurements: "; font-weight: bold; }
+{%- endif -%}
+</style>

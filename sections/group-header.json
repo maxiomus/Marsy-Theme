@@ -1,0 +1,267 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "header",
+  "name": "Header",
+  "sections": {
+    "announcement": {
+      "type": "announcement",
+      "blocks": {
+        "text-0": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>FREE US SHIPPING ON ORDERS OVER $150</strong></p>",
+            "target_url_enabled": false,
+            "target_url": "",
+            "target_referrer_enabled": false,
+            "target_referrer": "",
+            "target_device_enabled": false,
+            "target_device": "mobile"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>New Customers Save 10% | Sign Up</p>",
+            "target_url_enabled": false,
+            "target_url": "",
+            "target_referrer_enabled": false,
+            "target_referrer": "",
+            "target_device_enabled": false,
+            "target_device": "mobile"
+          }
+        }
+      },
+      "block_order": [
+        "text-0",
+        "text"
+      ],
+      "settings": {
+        "show_border": true,
+        "layout": "slider",
+        "slider_speed": 7,
+        "text_alignment": "center",
+        "show_arrows": false,
+        "marquee_speed": 100,
+        "message_spacing": 10,
+        "text_font_size": "body-x-small",
+        "color_scheme": "scheme-1",
+        "border_color": "#212121",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "header": {
+      "type": "header",
+      "blocks": {
+        "image": {
+          "type": "image",
+          "settings": {
+            "position": "1",
+            "aspect_ratio": 1,
+            "wide_image": false,
+            "overlay_type": "text",
+            "title": "Shop Now",
+            "heading_font_size": "heading-mini",
+            "link_text": "",
+            "text_font_size": "body-medium",
+            "link": "",
+            "text_color": "#fcfbf9"
+          }
+        },
+        "image-0": {
+          "type": "image",
+          "settings": {
+            "position": "1",
+            "aspect_ratio": 1,
+            "wide_image": false,
+            "overlay_type": "text",
+            "title": "Shop Now",
+            "heading_font_size": "heading-mini",
+            "link_text": "",
+            "text_font_size": "body-medium",
+            "link": "",
+            "text_color": "#fcfbf9"
+          }
+        },
+        "image_GqpRXb": {
+          "type": "image",
+          "settings": {
+            "position": "2",
+            "aspect_ratio": 1,
+            "wide_image": false,
+            "overlay_type": "text",
+            "title": "Shop Now",
+            "heading_font_size": "heading-mini",
+            "link_text": "",
+            "text_font_size": "body-medium",
+            "link": "",
+            "text_color": "#fcfbf9"
+          }
+        },
+        "image_eLNELJ": {
+          "type": "image",
+          "settings": {
+            "position": "3",
+            "aspect_ratio": 1,
+            "wide_image": false,
+            "overlay_type": "text",
+            "title": "Shop Now",
+            "heading_font_size": "heading-mini",
+            "link_text": "",
+            "text_font_size": "body-medium",
+            "link": "",
+            "text_color": "#fcfbf9"
+          }
+        }
+      },
+      "block_order": [
+        "image",
+        "image-0",
+        "image_GqpRXb",
+        "image_eLNELJ"
+      ],
+      "settings": {
+        "header_sticky": true,
+        "enable_search": true,
+        "header_style": "logo_beside",
+        "show_separator_line": false,
+        "header_border_color": "",
+        "separator_opacity": 50,
+        "show_icons": false,
+        "icon_as_circle": false,
+        "cart_icon_family": "bag",
+        "logo": "shopify://shop_images/MARSYLOGO-black.png",
+        "logo_max_limit": 100,
+        "logo_max_limit_mobile": 80,
+        "main_menu_linklist": "main-menu",
+        "enable_call_to_action": false,
+        "button_text": "",
+        "button_link": "",
+        "button_type": "btn--primary",
+        "show_social_icons": false,
+        "secondary_menu_linklist": "",
+        "show_locale_selector": false,
+        "show_locale_code": false,
+        "show_globe_icon": false,
+        "show_country_selector": false,
+        "show_country_name": false,
+        "show_country_flag": false,
+        "highlight_item": "Sale",
+        "highlight_item_color": "#d02e2e",
+        "transparent_home": false,
+        "transparent_collection": false,
+        "transparent_article": false,
+        "transparent_page": false,
+        "transparent_product_page": false,
+        "padding_top": 5,
+        "padding_bottom": 5
+      }
+    },
+    "mobile-menu": {
+      "type": "mobile-menu",
+      "blocks": {
+        "divider_cgThHX": {
+          "type": "divider",
+          "settings": {
+            "show_line": false,
+            "padding_bottom": 16
+          }
+        },
+        "menu": {
+          "type": "menu",
+          "settings": {
+            "mobile_menu_linklist": "main-menu",
+            "text_font_size": "body-small",
+            "highlight_item": "Sale",
+            "highlight_item_color": "#d02e2e",
+            "padding": false,
+            "padding_bottom": 14
+          }
+        },
+        "divider": {
+          "type": "divider",
+          "settings": {
+            "show_line": true,
+            "padding_bottom": 8
+          }
+        },
+        "text-1": {
+          "type": "text",
+          "settings": {
+            "text": "Shop our new arrivals:",
+            "align_text": "text-left",
+            "text_font_size": "body-medium",
+            "padding_bottom": 14
+          }
+        },
+        "product": {
+          "type": "product",
+          "settings": {
+            "product": "embroidered-front-tie-sleeveless-top",
+            "image_width": 15,
+            "text_font_size": "body-small",
+            "bg_color": "",
+            "padding": false,
+            "pin_to_bottom": false,
+            "padding_bottom": 14
+          }
+        },
+        "product-0": {
+          "type": "product",
+          "settings": {
+            "product": "emroidered-smocked-waist-shorts",
+            "image_width": 15,
+            "text_font_size": "body-small",
+            "bg_color": "",
+            "padding": false,
+            "pin_to_bottom": false,
+            "padding_bottom": 14
+          }
+        },
+        "divider-0": {
+          "type": "divider",
+          "settings": {
+            "show_line": true,
+            "padding_bottom": 8
+          }
+        },
+        "socials": {
+          "type": "socials",
+          "settings": {
+            "width": "full",
+            "pin_to_bottom": false,
+            "padding_bottom": 10
+          }
+        }
+      },
+      "block_order": [
+        "divider_cgThHX",
+        "menu",
+        "divider",
+        "text-1",
+        "product",
+        "product-0",
+        "divider-0",
+        "socials"
+      ],
+      "settings": {
+        "logo": "shopify://shop_images/MARSYLOGO-black.png",
+        "logo_max_limit": 75,
+        "color_scheme": "scheme-1"
+      }
+    }
+  },
+  "order": [
+    "announcement",
+    "header",
+    "mobile-menu"
+  ]
+}

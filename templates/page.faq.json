@@ -1,0 +1,388 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "section-divider": {
+      "type": "section-divider",
+      "settings": {
+        "show_line": true,
+        "width": "wrapper--full",
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "subheading": "",
+        "show_title": true,
+        "heading_font_size": "heading-large",
+        "show_content": true,
+        "text_font_size": "body-medium",
+        "align_text": "text-center",
+        "width": "wrapper",
+        "color_scheme": "",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "heading_tag": "automatic"
+      }
+    },
+    "section-rich-text": {
+      "type": "section-rich-text",
+      "blocks": {
+        "subheading": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "Have a question?",
+            "padding_bottom": 16
+          }
+        },
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "title": "Frequently Asked Questions",
+            "heading_font_size": "heading-medium",
+            "padding_bottom": 16,
+            "heading_tag": "automatic"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Please see below for answers to common questions from customers</p>",
+            "text_font_size": "body-medium",
+            "padding_bottom": 16
+          }
+        }
+      },
+      "block_order": [
+        "subheading",
+        "heading",
+        "text"
+      ],
+      "settings": {
+        "align_text": "text-center",
+        "width": "wrapper",
+        "color_scheme": "",
+        "overlay_type": "disabled",
+        "padding_top": 100,
+        "padding_bottom": 0
+      }
+    },
+    "section-sidebar": {
+      "type": "section-sidebar",
+      "blocks": {
+        "header": {
+          "type": "header",
+          "settings": {
+            "title": "Shipping"
+          }
+        },
+        "accordion_gNpaBT": {
+          "type": "accordion",
+          "settings": {
+            "title": "United States",
+            "content": "<p><strong>Shipping Option: </strong>Ground (Economy)</p><ul><li><strong>Estimated Delivery Time:</strong> 3 to 7 business days.</li><li><strong>Cost:</strong> $6.99</li></ul><p><strong>Shipping Option:</strong> Express</p><ul><li><strong>Estimated Delivery Time:</strong> 2 business days</li><li><strong>Cost:</strong> $14.99</li></ul>"
+          }
+        },
+        "accordion_GnFTRa": {
+          "type": "accordion",
+          "settings": {
+            "title": "International",
+            "content": "<p>At this time, we do not offer international shipping.</p>"
+          }
+        },
+        "accordion_Hj7XJX": {
+          "type": "accordion",
+          "disabled": true,
+          "settings": {
+            "title": "Duties & Taxes",
+            "content": "<p>Your order may be subject to import duties and taxes (including VAT), which are incurred once a shipment reaches your destination country. <strong>Marsy</strong> is not responsible for these charges if they are applied and are your responsibility as the customer.</p><p>Any applicable taxes and duties are billed to the recipient of an international shipment. Once customs officials determine the taxes and duties due, the recipient will be contacted to pay any charges so that the shipment can continue to move toward its destination. Please note, there will be an additional charge as the recipient.</p>"
+          }
+        },
+        "accordion_eXnYJ7": {
+          "type": "accordion",
+          "settings": {
+            "title": "Track My Order",
+            "content": "<p>When your order has shipped, you will receive an email notification from us which will include a tracking number you can use to check its status. Please allow 48 hours for the tracking information to become available. </p>"
+          }
+        },
+        "accordion_KdiqAp": {
+          "type": "accordion",
+          "settings": {
+            "title": "Holidays / Weekends",
+            "content": "<p>Weekends and holidays are excluded from the standard processing and shipping times, so please account for non-business days when choosing your shipping method.</p>"
+          }
+        },
+        "accordion": {
+          "type": "accordion",
+          "disabled": true,
+          "settings": {
+            "title": "How much is shipping?",
+            "content": "<p>We offer free shipping on all US orders, and a flat rate of $10 for all international orders.</p>"
+          }
+        },
+        "header_WDLw79": {
+          "type": "header",
+          "settings": {
+            "title": "Returns"
+          }
+        },
+        "accordion-0": {
+          "type": "accordion",
+          "disabled": true,
+          "settings": {
+            "title": "What is your return policy?",
+            "content": "<p>We accept returns within 14 days of the delivery date. </p>"
+          }
+        },
+        "accordion_UDC3Mm": {
+          "type": "accordion",
+          "settings": {
+            "title": "Conditons",
+            "content": "<p>If you are not satisfied with your purchase, return it to us for a full refund, subject to the following terms:</p><ul><li>Return must be requested within 14 days of the delivered date.</li><li>Items must be returned undamaged, unused, and with original tags attached.</li><li>Items must be returned with their packing slip. If a packing slip is not avialable, please include your order number on a note in your return package.</li></ul>"
+          }
+        },
+        "accordion_pf8QXB": {
+          "type": "accordion",
+          "settings": {
+            "title": "United States",
+            "content": "<p>All returns are subject to $6.99 restocking fee.</p>"
+          }
+        },
+        "accordion_QeHJrA": {
+          "type": "accordion",
+          "settings": {
+            "title": "Returns Processing Time",
+            "content": "<p>Returns take us 3 to 5 business days to process upon reaching our facility. You will receive a confirmation email once your return has been processed. Please see \"Refunds\" below for more detail.</p>"
+          }
+        },
+        "accordion_a3m74h": {
+          "type": "accordion",
+          "settings": {
+            "title": "Refunds",
+            "content": "<p>Returns are processed within 3 to 5 business days after your item(s) are delivered to our facility. Once your return is processed, you will be advised if the refund is approved or not. If approved, you will be notified and a refund will be issued to your original payment method. Please allow up to 10 business days for your refund to reflect on your credit card account. This varies depending on your financial institution.</p>"
+          }
+        },
+        "accordion_rAjBYT": {
+          "type": "accordion",
+          "settings": {
+            "title": "Exchanges",
+            "content": "<p>At this time, we do not offer or accept exchanges.</p>"
+          }
+        },
+        "accordion_GhyDHf": {
+          "type": "accordion",
+          "settings": {
+            "title": "Damages & Issues",
+            "content": "<p>Please inspect your order once it has been delivered and contact us immediately if the item is damaged, defective, or an incorrect item is received, so we can further evaluate the issue.</p>"
+          }
+        },
+        "accordion_rDhBMJ": {
+          "type": "accordion",
+          "settings": {
+            "title": "Exceptions",
+            "content": "<ul><li>Promotional Items</li><li>Final Sale</li><li>Gift Cards</li><li>Shipping Charges</li></ul>"
+          }
+        },
+        "accordion_fHTtb4": {
+          "type": "accordion",
+          "settings": {
+            "title": "Final Sale",
+            "content": "<ul><li>Final sale items are indicated as final sale on the product page with the red \"FINAL SALE\" text. This does not include merchandise that is faulty, damaged, or does not correspond to its description.</li><li>Any return of a FINAL SALE item will not be issued any form of credit - refund, store credit or exchange.</li><li>Defected items on final sale must be claimed for exchange within 7 days of receiving. The exchange will be the same item, color and size as the original order.</li><li>In the event you return a final sale item, you will be contacted to coordinate a return shipment back to you. You will also be responsible for the return shipment cost as you did not adhere to our terms & conditions. After our email is sent, failure to communicate with us within 2 business days to coordinate your return shipment will result in forfeit of item without any form of credit.</li></ul>"
+          }
+        },
+        "header_4CHeDk": {
+          "type": "header",
+          "settings": {
+            "title": "Ordering"
+          }
+        },
+        "accordion_BRa3Bm": {
+          "type": "accordion",
+          "settings": {
+            "title": "Order history and status",
+            "content": "<p>Once an order is placed, you will receive an order number and a confirmation email with your order summary. Orders generally take 1-3 business days for processing.</p><p>To check the current status of your order or to view your order history:</p><ol><li>Sign in to your account</li><li>Select \"Orders\" from your account page.</li><li>Find the order you are interested in and click on the \"order number\" or \"track order\" link to display your order details.</li></ol>"
+          }
+        },
+        "accordion_FQLYDM": {
+          "type": "accordion",
+          "settings": {
+            "title": "Order Changes",
+            "content": "<p>We work hard to process your order as quickly as possible. We highly recommend thoroughly reviewing all information prior to submitting your order. Once an order has been processed, we are unable to change the contents of your order.</p>"
+          }
+        },
+        "header-0": {
+          "type": "header",
+          "settings": {
+            "title": "Discount"
+          }
+        },
+        "accordion-1": {
+          "type": "accordion",
+          "settings": {
+            "title": "Can I use more than one discount code?",
+            "content": "<p>Only one discount code can be used per order and cannot be combined with other promotions.</p>"
+          }
+        },
+        "header_HYExY6": {
+          "type": "header",
+          "settings": {
+            "title": "Payment"
+          }
+        },
+        "accordion_k8qbPT": {
+          "type": "accordion",
+          "settings": {
+            "title": "Accepted payment methods",
+            "content": "<p><strong>CREDIT CARDS</strong>    <br/>We accept Visa, Mastercard, American Express, and Discover.</p><p><strong>PAYPAL</strong> <br/>You can use our single-click express feature to speed through checkout.</p>"
+          }
+        },
+        "accordion_gYjQFi": {
+          "type": "accordion",
+          "settings": {
+            "title": "Payment Security",
+            "content": "<p>All transactions submitted to us are encrypted with 128 SSL software which encrypts information you input to protect it from interception by outside parties. Marsy is committed to maintaining the highest levels of security and protection against fraud. We stay up-to-date with the latest in security technologies to ensure that your credit card information, contact information and shipping/billing information are confidential and safe.</p>"
+          }
+        },
+        "accordion_F367pF": {
+          "type": "accordion",
+          "settings": {
+            "title": "Order Verification",
+            "content": "<p>Orders may be subject to payment verification. For the protection of our customers, we want to ensure that every order that we ship out was authorized by the cardholder. If your order is placed on hold, we will reach out to you right away to ensure that the delays are minimal.</p>"
+          }
+        },
+        "header-1": {
+          "type": "header",
+          "settings": {
+            "title": "Contact"
+          }
+        },
+        "text-0": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Still have questions? We're happy to help! Please email us at info@iammarsy.com, and we will get back to you within 24-48 hours.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "header",
+        "accordion_gNpaBT",
+        "accordion_GnFTRa",
+        "accordion_Hj7XJX",
+        "accordion_eXnYJ7",
+        "accordion_KdiqAp",
+        "accordion",
+        "header_WDLw79",
+        "accordion-0",
+        "accordion_UDC3Mm",
+        "accordion_pf8QXB",
+        "accordion_QeHJrA",
+        "accordion_a3m74h",
+        "accordion_rAjBYT",
+        "accordion_GhyDHf",
+        "accordion_rDhBMJ",
+        "accordion_fHTtb4",
+        "header_4CHeDk",
+        "accordion_BRa3Bm",
+        "accordion_FQLYDM",
+        "header-0",
+        "accordion-1",
+        "header_HYExY6",
+        "accordion_k8qbPT",
+        "accordion_gYjQFi",
+        "accordion_F367pF",
+        "header-1",
+        "text-0"
+      ],
+      "settings": {
+        "heading_font_size": "heading-x-small",
+        "width": "wrapper",
+        "color_scheme": "",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "section-text-row": {
+      "type": "section-text-row",
+      "blocks": {
+        "icon": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "icon-shield",
+            "icon_size": 20,
+            "icon_color": "",
+            "title": "Secure transactions",
+            "heading_font_size": "heading-x-small",
+            "text": "<p>Transactions are handled with bank-grade security.</p>",
+            "text_font_size": "body-small",
+            "heading_tag": "automatic"
+          }
+        },
+        "icon-0": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "icon-check-circle",
+            "icon_size": 20,
+            "icon_color": "",
+            "title": "Simple checkout",
+            "heading_font_size": "heading-x-small",
+            "text": "<p>Our secure checkout is quick and easy to use.</p>",
+            "text_font_size": "body-small",
+            "heading_tag": "automatic"
+          }
+        },
+        "icon-1": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "icon-chat",
+            "icon_size": 20,
+            "icon_color": "",
+            "title": "Get in touch",
+            "heading_font_size": "heading-x-small",
+            "text": "<p>Have questions? Get in touch with us at any time.</p>",
+            "text_font_size": "body-small",
+            "heading_tag": "automatic"
+          }
+        }
+      },
+      "block_order": [
+        "icon",
+        "icon-0",
+        "icon-1"
+      ],
+      "settings": {
+        "title": "",
+        "heading_font_size": "heading-x-small",
+        "align_heading": "text-center",
+        "align_text": "text-center",
+        "icon_alignment": "icon--top",
+        "width": "wrapper--full-padded",
+        "align_columns": "flex-align-center",
+        "layout": "grid",
+        "grid": 3,
+        "layout_mobile": "1",
+        "color_scheme": "scheme-2",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "heading_tag": "automatic"
+      }
+    }
+  },
+  "order": [
+    "section-divider",
+    "main-page",
+    "section-rich-text",
+    "section-sidebar",
+    "section-text-row"
+  ]
+}

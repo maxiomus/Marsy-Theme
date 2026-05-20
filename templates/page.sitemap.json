@@ -1,0 +1,277 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "section-divider": {
+      "type": "section-divider",
+      "settings": {
+        "show_line": true,
+        "width": "wrapper--full",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "main-page": {
+      "type": "main-page",
+      "settings": {
+        "subheading": "",
+        "show_title": true,
+        "heading_font_size": "heading-medium",
+        "show_content": true,
+        "text_font_size": "body-small",
+        "align_text": "text-left",
+        "width": "wrapper",
+        "color_scheme": "",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "heading_tag": "automatic"
+      }
+    },
+    "section_rich_text_XYza8n": {
+      "type": "section-rich-text",
+      "blocks": {
+        "heading_w9Dky8": {
+          "type": "heading",
+          "settings": {
+            "title": "Customer Care",
+            "heading_font_size": "heading-x-small",
+            "padding_bottom": 16,
+            "heading_tag": "automatic"
+          }
+        }
+      },
+      "block_order": [
+        "heading_w9Dky8"
+      ],
+      "name": "Rich text",
+      "settings": {
+        "align_text": "text-left",
+        "width": "wrapper",
+        "color_scheme": "",
+        "overlay_type": "disabled",
+        "padding_top": 100,
+        "padding_bottom": 0
+      }
+    },
+    "section_custom_code_cC6UJw": {
+      "type": "section-custom-code",
+      "name": "Custom code",
+      "settings": {
+        "code": "<ul>\n  {% for link in linklists.customer-care.links %}\n  <li><a href=\"{{ link.url }}\">{{ link.title }}</a></li>\n  {% endfor %}\n</ul>",
+        "width": "wrapper",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_rich_text_Npr68h": {
+      "type": "section-rich-text",
+      "blocks": {
+        "heading_rbVCEm": {
+          "type": "heading",
+          "settings": {
+            "title": "My Account",
+            "heading_font_size": "heading-x-small",
+            "padding_bottom": 16,
+            "heading_tag": "automatic"
+          }
+        }
+      },
+      "block_order": [
+        "heading_rbVCEm"
+      ],
+      "name": "Rich text",
+      "settings": {
+        "align_text": "text-left",
+        "width": "wrapper",
+        "color_scheme": "",
+        "overlay_type": "disabled",
+        "padding_top": 100,
+        "padding_bottom": 0
+      }
+    },
+    "section_custom_code_6kQGqz": {
+      "type": "section-custom-code",
+      "name": "Custom code",
+      "settings": {
+        "code": "<ul>\n  {% for link in linklists.customer-account-main-menu.links %}\n  <li><a href=\"{{ link.url }}\">{{ link.title }}</a></li>\n  {% endfor %}\n</ul>",
+        "width": "wrapper",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_rich_text_Mj4t7q": {
+      "type": "section-rich-text",
+      "blocks": {
+        "heading_fFjR6K": {
+          "type": "heading",
+          "settings": {
+            "title": "About Us",
+            "heading_font_size": "heading-x-small",
+            "padding_bottom": 16,
+            "heading_tag": "automatic"
+          }
+        }
+      },
+      "block_order": [
+        "heading_fFjR6K"
+      ],
+      "name": "Rich text",
+      "settings": {
+        "align_text": "text-left",
+        "width": "wrapper",
+        "color_scheme": "",
+        "overlay_type": "disabled",
+        "padding_top": 50,
+        "padding_bottom": 0
+      }
+    },
+    "section_custom_code_AJtgpq": {
+      "type": "section-custom-code",
+      "name": "Custom code",
+      "settings": {
+        "code": "<ul>\n  {% for link in linklists.company.links %}\n  <li><a href=\"{{ link.url }}\">{{ link.title }}</a></li>\n  {% endfor %}\n</ul>",
+        "width": "wrapper",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_rich_text_69Yacx": {
+      "type": "section-rich-text",
+      "blocks": {
+        "heading_JXxeDD": {
+          "type": "heading",
+          "settings": {
+            "title": "Social",
+            "heading_font_size": "heading-x-small",
+            "padding_bottom": 16,
+            "heading_tag": "automatic"
+          }
+        }
+      },
+      "block_order": [
+        "heading_JXxeDD"
+      ],
+      "name": "Rich text",
+      "settings": {
+        "align_text": "text-left",
+        "width": "wrapper",
+        "color_scheme": "",
+        "overlay_type": "disabled",
+        "padding_top": 50,
+        "padding_bottom": 0
+      }
+    },
+    "section_custom_code_jABxxQ": {
+      "type": "section-custom-code",
+      "name": "Custom code",
+      "settings": {
+        "code": "<ul>\n  {% for link in linklists.connect.links %}\n  <li><a href=\"{{ link.url }}\">{{ link.title }}</a></li>\n  {% endfor %}\n</ul>",
+        "width": "wrapper",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_rich_text_9QmG8h": {
+      "type": "section-rich-text",
+      "blocks": {
+        "heading_cgeXwX": {
+          "type": "heading",
+          "settings": {
+            "title": "Legal",
+            "heading_font_size": "heading-x-small",
+            "padding_bottom": 16,
+            "heading_tag": "automatic"
+          }
+        }
+      },
+      "block_order": [
+        "heading_cgeXwX"
+      ],
+      "name": "Rich text",
+      "settings": {
+        "align_text": "text-left",
+        "width": "wrapper",
+        "color_scheme": "",
+        "overlay_type": "disabled",
+        "padding_top": 50,
+        "padding_bottom": 0
+      }
+    },
+    "section_custom_code_74fbpt": {
+      "type": "section-custom-code",
+      "name": "Custom code",
+      "settings": {
+        "code": "<ul>\n  {% for link in linklists.legal.links %}\n  <li><a href=\"{{ link.url }}\">{{ link.title }}</a></li>\n  {% endfor %}\n</ul>",
+        "width": "wrapper",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_rich_text_zQQkFC": {
+      "type": "section-rich-text",
+      "blocks": {
+        "heading_jFG7tX": {
+          "type": "heading",
+          "settings": {
+            "title": "Collections",
+            "heading_font_size": "heading-x-small",
+            "padding_bottom": 16,
+            "heading_tag": "automatic"
+          }
+        }
+      },
+      "block_order": [
+        "heading_jFG7tX"
+      ],
+      "name": "Rich text",
+      "settings": {
+        "align_text": "text-left",
+        "width": "wrapper",
+        "color_scheme": "",
+        "overlay_type": "disabled",
+        "padding_top": 50,
+        "padding_bottom": 0
+      }
+    },
+    "section_custom_code_j3rYMc": {
+      "type": "section-custom-code",
+      "name": "Custom code",
+      "settings": {
+        "code": "<ul>{%- for c in collections -%}<li><a href=\"{{ c.url }}\">{{ c.title }}</a></li>{%- endfor -%}</ul>",
+        "width": "wrapper",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "section-divider",
+    "main-page",
+    "section_rich_text_XYza8n",
+    "section_custom_code_cC6UJw",
+    "section_rich_text_Npr68h",
+    "section_custom_code_6kQGqz",
+    "section_rich_text_Mj4t7q",
+    "section_custom_code_AJtgpq",
+    "section_rich_text_69Yacx",
+    "section_custom_code_jABxxQ",
+    "section_rich_text_9QmG8h",
+    "section_custom_code_74fbpt",
+    "section_rich_text_zQQkFC",
+    "section_custom_code_j3rYMc"
+  ]
+}
