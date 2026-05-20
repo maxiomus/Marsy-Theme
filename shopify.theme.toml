@@ -1,0 +1,11 @@
+[environments.development]
+store = "marsy-27august.myshopify.com"
+theme = "163413000281"
+
+[environments.staging]
+store = "marsy-27august.myshopify.com"
+theme = "163413000281"
+
+[environments.production]
+store = "marsy-27august.myshopify.com"
+theme = "161015726169"
